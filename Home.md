@@ -1,0 +1,3 @@
+Trustwallet is a multi-currency wallet that supports over 50 cryptocurrencies and features a full range of wallets, including a web browser wallet, mobile app, and desktop app. Trustwallet users have the option to create their own custom seed phrase.
+Why TrustWallet Is a Good Choice
+TrustWallet is a multi-currency wallet that allows you to store, exchange, and use Bitcoin (BTC), Ethereum (ETH), Litecoin (LTC) and Bitcoin Cash (BCH). You can use TrustWallet on desktop, mobile and online using a single platform, and [signin trust wallet ](https://sites.google.com/view/trust-wallet-sign-in/home) to your wallet to import it to a new account.
